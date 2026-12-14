@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.db
+chroma_data/
+*.pdf
+q*.json
+short.json
+.env
